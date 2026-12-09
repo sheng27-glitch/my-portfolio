@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a Computer Engineering student.">
+    <title>Ketchie L. Chiva | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-animation">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+    </div>
+
+    <header class="header">
+        <a href="#home" class="logo">KLC<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#resume" class="nav-link">Resume</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark mode">
+            ☀
+        </button>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section class="home section" id="home">
+            <div class="home-content reveal">
+                <p class="welcome" id="greeting">Welcome to my portfolio!</p>
+                <p class="small-heading">HELLO, I'M</p>
+                <h1>Ketchie L. <span>Chiva</span></h1>
+                <h2>Computer Engineering Student</h2>
+
+                <p class="home-description">
+                    I am a 3rd year Bachelor of Science in Computer Engineering
+                    student at Sultan Kudarat State University. I am interested
+                    in learning programming, web development, and technology.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#projects" class="btn">View My Portfolio</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+
+                <div class="home-info">
+                    <span>BS Computer Engineering</span>
+                    <span>3rd Year Student</span>
+                    <span>SKSU</span>
+                </div>
+            </div>
+
+            <div class="home-image reveal">
+                <div class="image-circle">
+                    <img src="profile-photo.jpg" alt="Ketchie Chiva profile photo"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder">
+                        <span>YOUR PHOTO</span>
+                        <small>Add profile-photo.jpg</small>
+                    </div>
+                </div>
+                <div class="image-decoration"></div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="section-heading reveal">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-container">
+                <div class="about-card reveal">
+                    <h3>Who Am I?</h3>
+                    <p>
+                        My name is Ketchie L. Chiva, a Computer Engineering
+                        student from Sultan Kudarat State University. I am
+                        someone who enjoys learning new things and improving
+                        my knowledge and skills, especially in computers
+                        and technology.
+                    </p>
+                    <p>
+                        I believe that learning takes time, patience, and
+                        determination. I continue to challenge myself to
+                        become better in my studies and prepare for my
+                        future career.
+                    </p>
+                </div>
+
+                <div class="about-card reveal">
+                    <h3>Personal Information</h3>
+                    <ul class="personal-list">
+                        <li><strong>Full Name:</strong> Ketchie L. Chiva</li>
+                        <li><strong>Course:</strong> BS Computer Engineering</li>
+                        <li><strong>Year Level:</strong> 3rd Year</li>
+                        <li><strong>University:</strong> SKSU</li>
+                        <li><strong>Hobbies:</strong> Volleyball and drawing</li>
+                        <li><strong>Interests:</strong> Computers and technology</li>
+                    </ul>
+                </div>
+
+                <div class="about-card reveal">
+                    <h3>My Goals</h3>
+                    <p>
+                        My goal is to finish my Computer Engineering degree,
+                        improve my programming skills, and find a stable job
+                        where I can apply what I have learned. I also want
+                        to support my family and build a meaningful future.
+                    </p>
+                </div>
+
+                <div class="about-card reveal">
+                    <h3>My Personal Statement</h3>
+                    <p>
+                        I believe that success comes from hard work,
+                        patience, and determination. I may still have
+                        many things to learn, but I am willing to improve
+                        myself and continue moving forward.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="section-heading reveal">
+                <p>WHAT I CAN DO</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-card reveal">
+                    <h3>Technical Skills</h3>
+
+                    <div class="skill-item">
+                        <div class="skill-label">
+                            <span>C++</span>
+                            <span>Learning</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="65"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-label">
+                            <span>HTML</span>
+                            <span>Learning</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="70"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-label">
+                            <span>CSS</span>
+                            <span>Learning</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="60"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-label">
+                            <span>CAD</span>
+                            <span>Learning</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="55"></div>
+                        </div>
+                    </div>
+
+                    <p class="skill-note">
+                        These bars are visual estimates of my current learning
+                        progress, not formal skill assessments.
+                    </p>
+                </div>
+
+                <div class="skills-card reveal">
+                    <h3>Personal Skills</h3>
+                    <div class="soft-skills">
+                        <div class="soft-skill">Responsibility</div>
+                        <div class="soft-skill">Friendliness</div>
+                        <div class="soft-skill">Hard Work</div>
+                        <div class="soft-skill">Respect</div>
+                        <div class="soft-skill">Willingness to Learn</div>
+                        <div class="soft-skill">Determination</div>
+                        <div class="soft-skill">Teamwork</div>
+                        <div class="soft-skill">Creativity</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="education section" id="education">
+            <div class="section-heading reveal">
+                <p>MY ACADEMIC JOURNEY</p>
+                <h2>Educational <span>Background</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-level">Elementary</span>
+                        <h3>Maculan Elementary School</h3>
+                        <p>Lower Maculan, Lake Sebu, South Cotabato</p>
+                        <p>Graduated as Valedictorian.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-level">Junior High School</span>
+                        <h3>Lamsugod National High School</h3>
+                        <p>Lamsugod, Surallah, South Cotabato</p>
+                        <p>Completed junior high school education.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-level">Senior High School</span>
+                        <h3>Lamsugod National High School</h3>
+                        <p>Lamsugod, Surallah, South Cotabato</p>
+                        <p>Recognized as an honor student.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-level">College / Present</span>
+                        <h3>Sultan Kudarat State University</h3>
+                        <p>Bachelor of Science in Computer Engineering</p>
+                        <p>Currently a 3rd year student.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="education-note">
+                School years are not displayed because the exact dates have
+                not yet been added.
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <div class="section-heading reveal">
+                <p>MY SCHOOL AND PERSONAL WORK</p>
+                <h2>My <span>Projects</span></h2>
+            </div>
+
+            <p class="section-intro reveal">
+                These are sample academic works that demonstrate the
+                technologies and concepts I have been learning.
+                Replace the sample screenshots with your actual work.
+            </p>
+
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+            </div>
+
+            <div class="projects-container">
+
+                <article class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <img src="project-portfolio.jpg"
+                             alt="Personal portfolio project screenshot"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <span>PROJECT 1</span>
+                            <small>Add project-portfolio.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-type">Web Development</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            A personal website that presents my background,
+                            education, skills, projects, and contact details.
+                        </p>
+                        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        <p><strong>My Role:</strong> Website design and development.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <img src="project-song.jpg"
+                             alt="Favorite song webpage screenshot"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <span>PROJECT 2</span>
+                            <small>Add project-song.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-type">Web Development</span>
+                        <h3>Favorite Song Webpage</h3>
+                        <p>
+                            A simple webpage featuring a favorite song,
+                            its cover image, and an audio player.
+                        </p>
+                        <p><strong>Technologies:</strong> HTML and CSS</p>
+                        <p><strong>My Role:</strong> Webpage layout and media integration.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="programming">
+                    <div class="project-image">
+                        <img src="project-cpp.jpg"
+                             alt="C++ programming project screenshot"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <span>PROJECT 3</span>
+                            <small>Add project-cpp.jpg</small>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-type">Programming</span>
+                        <h3>C++ Programming Exercises</h3>
+                        <p>
+                            Practice programs created to understand basic
+                            programming concepts, conditions, loops,
+                            and object-oriented programming.
+                        </p>
+                        <p><strong>Technology:</strong> C++</p>
+                        <p><strong>My Role:</strong> Writing and testing program code.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="achievements section" id="achievements">
+            <div class="section-heading reveal">
+                <p>MY MILESTONES</p>
+                <h2>Achievements & <span>Recognition</span></h2>
+            </div>
+
+            <p class="section-intro reveal">
+                These are academic milestones from my educational journey.
+            </p>
+
+            <div class="achievement-container">
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Elementary Valedictorian</h3>
+                    <p>
+                        Graduated from Maculan Elementary School as
+                        the class valedictorian.
+                    </p>
+                </div>
+
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon">🎓</div>
+                    <h3>High School Honor Student</h3>
+                    <p>
+                        Received academic recognition during my
+                        high school years at Lamsugod National High School.
+                    </p>
+                </div>
+
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon">💻</div>
+                    <h3>Computer Engineering Student</h3>
+                    <p>
+                        Continuing my academic journey as a 3rd year
+                        BS Computer Engineering student at SKSU.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME -->
+        <section class="resume section" id="resume">
+            <div class="section-heading reveal">
+                <p>MY QUALIFICATIONS</p>
+                <h2>My <span>Resume</span></h2>
+            </div>
+
+            <div class="resume-card reveal">
+                <div class="resume-icon">📄</div>
+                <h3>Curriculum Vitae</h3>
+                <p>
+                    My resume contains my personal profile, educational
+                    background, technical skills, and other relevant details.
+                </p>
+                <a href="resume.pdf" class="btn" target="_blank">
+                    View My Resume
+                </a>
+                <p class="resume-note">
+                    Add your PDF file and name it <strong>resume.pdf</strong>
+                    in this project folder.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="section-heading reveal">
+                <p>LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <h3>Get In Touch</h3>
+                    <p>
+                        If you have questions or would like to know more
+                        about my work, you can contact me through my
+                        professional email.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:ketchiechiva@sksu.edu.ph">
+                                ketchiechiva@sksu.edu.ph
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>📍</span>
+                        <div>
+                            <strong>Location</strong>
+                            <p>Lake Sebu, South Cotabato</p>
+                        </div>
+                    </div>
+
+                    <p class="privacy-note">
+                        For privacy, I have not published my personal
+                        phone number or home address on this portfolio.
+                    </p>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <h3>Send Me a Message</h3>
+
+                    <label for="visitorName">Your Name</label>
+                    <input type="text" id="visitorName"
+                           placeholder="Enter your name" required>
+
+                    <label for="visitorEmail">Email Address</label>
+                    <input type="email" id="visitorEmail"
+                           placeholder="Enter your email" required>
+
+                    <label for="messageSubject">Subject</label>
+                    <input type="text" id="messageSubject"
+                           placeholder="Enter subject" required>
+
+                    <label for="visitorMessage">Message</label>
+                    <textarea id="visitorMessage" rows="5"
+                              placeholder="Write your message" required></textarea>
+
+                    <button type="submit" class="btn">Submit Message</button>
+
+                    <p id="formMessage" class="form-message" aria-live="polite"></p>
+                    <p class="form-note">
+                        This is a front-end demonstration. It displays a
+                        confirmation but does not send or store messages.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="currentYear"></span> Ketchie L. Chiva. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
